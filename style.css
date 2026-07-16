@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    background-color: #f4f6fb;
+    color: #2d3436;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+.sidebar-brand {
+    padding: 25px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-brand-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #0d6efd;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 21px;
+}
+
+.sidebar-menu {
+    padding: 20px 12px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 15px;
+    margin-bottom: 5px;
+
+    color: #cbd5e1;
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    transition: all 0.2s ease;
+}
+
+.sidebar-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: white;
+    transform: translateX(3px);
+}
+
+.sidebar-menu a.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.sidebar-menu i {
+    width: 22px;
+    font-size: 18px;
+}
+
+.sidebar-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: 20px 5px;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* PAGE HEADER */
+
+.page-header {
+    margin-bottom: 25px;
+}
+
+.page-header h2 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.page-header p {
+    color: #8b95a5;
+    margin-bottom: 0;
+}
+
+/* CARDS */
+
+.content-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.content-card .card-body {
+    padding: 24px;
+}
+
+/* TABLE */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8f9fc;
+    color: #6c757d;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 14px;
+    border-bottom: none;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 14px;
+    vertical-align: middle;
+    border-color: #edf0f5;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fc;
+}
+
+/* BUTTON */
+
+.btn {
+    border-radius: 8px;
+}
+
+.btn-primary {
+    box-shadow: 0 3px 8px rgba(13, 110, 253, 0.2);
+}
+
+/* FORM */
+
+.form-control,
+.form-select {
+    border-radius: 9px;
+    padding: 10px 12px;
+    border-color: #dee2e6;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.12);
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+
+/* ALERT */
+
+.alert {
+    border: none;
+    border-radius: 10px;
+}
+
+/* BADGE */
+
+.badge {
+    padding: 7px 10px;
+    border-radius: 7px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        min-height: auto;
+        position: relative;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}
+
+/* ==========================================
+   SIDEBAR USER
+========================================== */
+
+.sidebar-user {
+    margin: 0 15px 15px;
+    padding: 15px;
+
+    background-color: rgba(255, 255, 255, 0.08);
+
+    border-radius: 12px;
+}
+
+
+.sidebar-user-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(255, 255, 255, 0.15);
+
+    color: #ffffff;
+
+    border-radius: 10px;
+}
+
+
+.sidebar-user-name {
+    max-width: 120px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+.sidebar-user-role {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
+/* ==========================================
+   SIDEBAR LOGOUT
+========================================== */
+
+.sidebar-logout:hover {
+    background-color: rgba(220, 53, 69, 0.15) !important;
+
+    color: #ff8c98 !important;
+}
